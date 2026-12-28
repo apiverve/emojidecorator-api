@@ -4,6 +4,6 @@ require_relative "apiverve_emojidecorator/client"
 
 module APIVerve
   module Emojidecorator
-    VERSION = "1.2.8"
+    VERSION = "1.2.9"
   end
 end
